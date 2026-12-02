@@ -1,0 +1,20 @@
+{
+  "name": "piccolo",
+  "package": "piccolo",
+  "version": "1.0.0",
+  "title": "مكتبة piccolo — ORM بيكولو للغة APL",
+  "description": "ORM بيكولو. كلمات عربية للغة APL تلف حزمة piccolo.",
+  "entry": "piccolo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "piccolo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "piccolo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-piccolo"
+}
