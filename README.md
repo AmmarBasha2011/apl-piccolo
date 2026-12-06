@@ -24,7 +24,7 @@ pip install piccolo
 
 ## الكلمات اللي بتضيفها
 
-**1075 عنصراً عربياً** (الدوال: 988، الثوابت: 87).
+**1068 عنصراً عربياً** (الدوال: 985، الثوابت: 83).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -260,9 +260,6 @@ pip install piccolo
 | `بيكولو_ابس_ميجراتيونس_كوماندس_كلين_كلين_ميجراتيون_ماناجير` | `piccolo.apps.migrations.commands.clean.CleanMigrationManager` | دالة |
 | `بيكولو_ابس_ميجراتيونس_كوماندس_كلين_كلين_ميجراتيون_ماناجير_جلب_ميجراتيون_يدس_إلى_احذف` | `piccolo.apps.migrations.commands.clean.CleanMigrationManager.get_migration_ids_to_remove` | دالة |
 | `بيكولو_ابس_ميجراتيونس_كوماندس_كلين_كلين_ميجراتيون_ماناجير_شغّل` | `piccolo.apps.migrations.commands.clean.CleanMigrationManager.run` | دالة |
-| `بيكولو_ابس_وسير_بيكولو_ميجراتيونس_201914ت21521_فورواردس` | `piccolo.apps.user.piccolo_migrations.2019-11-14T21-52-21.forwards` | دالة |
-| `بيكولو_ابس_وسير_بيكولو_ميجراتيونس_202061ت21385_فورواردس` | `piccolo.apps.user.piccolo_migrations.2020-06-11T21-38-55.forwards` | دالة |
-| `بيكولو_ابس_وسير_بيكولو_ميجراتيونس_20210430ت161415_فورواردس` | `piccolo.apps.user.piccolo_migrations.2021-04-30T16-14-15.forwards` | دالة |
 | `بيكولو_ابس_وسير_تابليس_أساس_وسير` | `piccolo.apps.user.tables.BaseUser` | دالة |
 | `بيكولو_ابس_وسير_تابليس_أساس_وسير_إنشاء_وسير` | `piccolo.apps.user.tables.BaseUser.create_user` | دالة |
 | `بيكولو_ابس_وسير_تابليس_أساس_وسير_إنشاء_وسير_تزامن` | `piccolo.apps.user.tables.BaseUser.create_user_sync` | دالة |
@@ -1061,10 +1058,6 @@ pip install piccolo
 | `بيكولو_ابس_ميجراتيونس_كوماندس_جديد_VALID_بيثون_مودول_تشاراكتيرس` | `piccolo.apps.migrations.commands.new.VALID_PYTHON_MODULE_CHARACTERS` | ثابت |
 | `بيكولو_ابس_ميجراتيونس_كوماندس_جديد_تيمبلات_ديريكتوري` | `piccolo.apps.migrations.commands.new.TEMPLATE_DIRECTORY` | ثابت |
 | `بيكولو_ابس_وسير_بيكولو_اب_كورينت_ديريكتوري` | `piccolo.apps.user.piccolo_app.CURRENT_DIRECTORY` | ثابت |
-| `بيكولو_ابس_وسير_بيكولو_ميجراتيونس_201914ت21521_ID` | `piccolo.apps.user.piccolo_migrations.2019-11-14T21-52-21.ID` | ثابت |
-| `بيكولو_ابس_وسير_بيكولو_ميجراتيونس_202061ت21385_ID` | `piccolo.apps.user.piccolo_migrations.2020-06-11T21-38-55.ID` | ثابت |
-| `بيكولو_ابس_وسير_بيكولو_ميجراتيونس_20210430ت161415_ID` | `piccolo.apps.user.piccolo_migrations.2021-04-30T16-14-15.ID` | ثابت |
-| `بيكولو_ابس_وسير_بيكولو_ميجراتيونس_20210430ت161415_فيرسيون` | `piccolo.apps.user.piccolo_migrations.2021-04-30T16-14-15.VERSION` | ثابت |
 | `بيكولو_ابس_وسير_كوماندس_تشانج_بيرميسيونس_TYPE_تشيكينج` | `piccolo.apps.user.commands.change_permissions.TYPE_CHECKING` | ثابت |
 | `بيكولو_تابل_TYPE_تشيكينج` | `piccolo.table.TYPE_CHECKING` | ثابت |
 | `بيكولو_تابل_تابلينام_وارنينج` | `piccolo.table.TABLENAME_WARNING` | ثابت |
