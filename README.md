@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة piccolo للغة APL
 
 ORM بيكولو. كلمات عربية للغة APL تلف حزمة Python الحقيقية `piccolo`.
